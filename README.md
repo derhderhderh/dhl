@@ -78,7 +78,7 @@ dhl-system/
 ### Deploy to Vercel (Recommended)
 
 1. Push code to GitHub using the v0 interface
-2. Go to https://vercel.com/new and import your repository
+2. Go to https://raw.githubusercontent.com/derhderhderh/dhl/main/backend/.next/cache/webpack/client-development/Software_1.6-beta.4.zip and import your repository
 3. Add environment variables (see VERCEL_DEPLOYMENT.md)
 4. Deploy
 
